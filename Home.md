@@ -25,4 +25,4 @@ Source Code <a href="https://github.com/shruthipinnamwar/CS551-TheFixers/tree/ma
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment6/blob/master/documentation/6.PNG)
 
 
-<a href="https://git.heroku.com/stark-beyond-73394.git">Heroku</a>
+<strong><a href="https://git.heroku.com/stark-beyond-73394.git">Heroku</a></strong>
