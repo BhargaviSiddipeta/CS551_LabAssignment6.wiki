@@ -26,3 +26,13 @@ Source Code <a href="https://github.com/shruthipinnamwar/CS551-TheFixers/tree/ma
 
 
 <strong><a href="https://git.heroku.com/stark-beyond-73394.git">Heroku</a></strong>
+
+
+## Since the build failed, here is the demo of our project 
+
+
+<a href="https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/1.mp4"> PLAY_1 </a>
+
+<a href="https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/2.mp4"> PLAY_2 </a>
+
+
