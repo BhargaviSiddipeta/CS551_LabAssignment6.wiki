@@ -25,7 +25,7 @@ Source Code <a href="https://github.com/shruthipinnamwar/CS551-TheFixers/tree/ma
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment6/blob/master/documentation/6.PNG)
 
 
-<strong><a href="https://git.heroku.com/stark-beyond-73394.git">Heroku</a></strong>
+<strong><a href="https://git.heroku.com/stark-beyond-73394.git">Link to Heroku</a></strong>
 
 
 ## Since the build failed, here is the demo of our project 
