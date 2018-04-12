@@ -39,5 +39,5 @@ Welcome to the CS551_LabAssignment6 wiki!
 
 ### Google drive url for video
 
-<h2><a href="https://drive.google.com/file/d/1Ad23mZ8sNG3If2t225VCdhH3_4S5o_Ze/view?usp=sharing">Google drive</a></h2>
+<h2><a href="https://drive.google.com/file/d/1Ad23mZ8sNG3If2t225VCdhH3_4S5o_Ze/view?usp=sharing">Play Propel</a></h2>
 
