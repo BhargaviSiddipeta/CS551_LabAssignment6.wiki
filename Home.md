@@ -31,8 +31,8 @@ Source Code <a href="https://github.com/shruthipinnamwar/CS551-TheFixers/tree/ma
 ## Since the build failed, here is the demo of our project 
 
 
-<a href="https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/1.mp4"> PLAY_1 </a>
+<h2><a href="https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/1.mp4"> PLAY_1 </a></h2>
 
-<a href="https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/2.mp4"> PLAY_2 </a>
-
+<h2><a href="https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/2.mp4"> PLAY_2 </a>
+</h2>
 
